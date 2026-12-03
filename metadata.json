@@ -1,0 +1,6 @@
+{
+  "name": "POLAR OS 1.0",
+  "description": "POLAR OS 1.0 by Hamdan Sayed — Beyond Technology. Beyond Limits. A futuristic web operating system with glassmorphic desktop, 15+ built-in apps, Gemini AI intelligence, and Google Tasks sync.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
